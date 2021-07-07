@@ -28,7 +28,7 @@
     <td>댓글 등록</td>
     <td>POST</td>
     <td>/api/reply</td>
-    <td>{ <br> "content" : "댓글 내용" <br>, "writer" : "작성자"<br> }</td>
+    <td>{ <br> "content" : "댓글 내용" <br> }</td>
     <td> 등록 성공힌 게시글의 id </td>
   </tr>
 
